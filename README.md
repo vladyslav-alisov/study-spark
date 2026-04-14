@@ -22,6 +22,9 @@
 | :---: | :---: | :---: |
 | ![Home](screenshots/home.png) | ![Discovery](screenshots/discovery.png) | ![Quiz](screenshots/quiz.png) |
 
+## 🎥 Video Demonstration
+<video src="https://github.com/user-attachments/assets/a05a29c0-16bb-4b4e-8fc5-4ee87719fbbb" controls width="100%"></video>
+
 ## 🛠 Tech Stack
 
 - **Framework**: [Flutter](https://flutter.dev)
