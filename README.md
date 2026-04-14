@@ -13,8 +13,14 @@
 - **Subject-Specific Quizzes**: Validate your understanding with immediate feedback through integrated quizzes.
 - **Mixed Subject Challenges**: Test your overall knowledge with randomized questions from across the entire curriculum.
 - **Premium Aesthetics**:
-    - **Material 3 Design**: Modern, clean UI with vibrant, subject-harmonious color palettes.
-    - **Tactile Animations**: High-end scale and flip animations for a physical, premium mobile experience.
+    - **Gradient UI**: Modern, Material 3 design with vibrant, harmonious color palettes.
+    - **Tactile Feedback**: Custom scale-on-press animations for a physical, high-end feel.
+
+## 📸 Screenshots
+
+| Home Screen | Discovery Deck | Quiz Mode |
+| :---: | :---: | :---: |
+| ![Home](screenshots/home.png) | ![Discovery](screenshots/discovery.png) | ![Quiz](screenshots/quiz.png) |
 
 ## 🛠 Tech Stack
 
