@@ -1,42 +1,37 @@
 # Study Spark ⚡️
 
-**Study Spark** is a modern, premium educational mobile application designed to simplify learning for high school and university students. Focusing on Core STEM subjects—**Math, Physics, and Chemistry**—it provides a sleek, interactive environment for reviewing theory, referencing formulas, and testing knowledge.
+**Study Spark** is a premium educational mobile application designed to simplify learning for STEM students. Focusing on **Math, Physics, and Chemistry**, it provides a streamlined, feature-rich environment for reviewing academic theory and testing knowledge.
 
 ![App Icon](assets/images/logo.png)
 
 ## 🚀 Key Features
 
-- **Discovery Deck**: An interactive, randomized flashcard experience with smooth 3D flip animations to boost memorization across all STEM subjects.
-- **Interactive Subject Modules**: Deep dive into Math, Physics, and Chemistry with curated content.
-- **Smart Progress Tracking**: 
-    - **Lesson Persistence**: Automatically tracks which topics you've read (e.g., "3 / 5 lessons read").
-    - **Quiz Achievements**: Marks quizzes as completed permanently, even if you retake them for practice.
-- **Formula Reference**: A searchable library of essential academic formulas.
-- **Flashcards**: Interactive study cards for quick memorization.
-- **Daily Quizzes**: Subject-specific tests to validate your understanding with immediate feedback.
+- **Discovery Deck**: An interactive, randomized flashcard experience featuring smooth 3D flip animations to boost memorization across all STEM subjects.
+- **Interactive Subject Modules**: Deep dive into specialized content for Math, Physics, and Chemistry.
+- **Comprehensive Formula Reference**: Fast-revision cards for essential academic formulas.
+- **Bite-Sized Facts**: Quickly memorize key scientific principles with curated fact cards.
+- **Subject-Specific Quizzes**: Validate your understanding with immediate feedback through integrated quizzes.
+- **Mixed Subject Challenges**: Test your overall knowledge with randomized questions from across the entire curriculum.
 - **Premium Aesthetics**:
-    - **Dynamic Greetings**: personalized "Good Morning/Evening" messages based on your time.
-    - **Tactile Feedback**: Custom scale-on-press animations for a physical, high-end feel.
-    - **Gradient UI**: Modern, Material 3 design with vibrant, harmonious color palettes.
+    - **Material 3 Design**: Modern, clean UI with vibrant, subject-harmonious color palettes.
+    - **Tactile Animations**: High-end scale and flip animations for a physical, premium mobile experience.
 
 ## 🛠 Tech Stack
 
 - **Framework**: [Flutter](https://flutter.dev)
-- **State Management**: [Provider](https://pub.dev/packages/provider)
-- **Local Storage**: [Shared Preferences](https://pub.dev/packages/shared_preferences)
-- **Design System**: Material 3 with Custom Animations
+- **Architecture**: Feature-Based Clean Architecture (InMemory Repository Pattern)
+- **Design System**: Material 3 with Custom 3D Transformations
 
 ## 📦 Getting Started
 
 ### Prerequisites
 - Flutter SDK (Latest Stable)
 - Android Studio / VS Code with Flutter extension
-- An iOS or Android emulator/device
 
 ### Installation
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/study_spark.git
+   git clone https://github.com/vladyslav-alisov/study-spark.git
    cd study_spark
    ```
 2. **Install dependencies**:
@@ -50,9 +45,9 @@
 
 ## 📂 Project Structure
 
-- `lib/providers/`: State management and persistence logic.
-- `lib/screens/tabs/`: Individual subject-specific screens (Home, Topics, Formulas, etc.).
-- `lib/widgets/`: Reusable UI components like `SubjectCard` and `SummaryTile`.
-- `lib/data/`: Centralized study content and subject definitions.
-- `assets/images/`: App icons and visual assets.
-
+- `lib/core/`: Application-wide configurations, themes, and global constants.
+- `lib/features/home/`: Dashboard UI and main navigation entry point.
+- `lib/features/study/`: Core content layer (formulas, facts) and subject-specific modules.
+- `lib/features/quiz/`: Interactive testing logic and quiz result management.
+- `lib/features/discovery/`: Randomized flashcard engine with 3D animation logic.
+- `lib/main.dart`: App entry point and dependency injection setup.
